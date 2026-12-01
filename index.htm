@@ -1,261 +1,200 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio — Elisa Marielle</title>
+    <meta name="description" content="Portfólio profissional de Elisa Marielle.">
+    <title>Elisa Marielle — Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="responsivo.css">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Gloock&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="icon" href="assets/foto.jpeg" type="image/x-icon">
 </head>
+
 <body>
-    <header>
-        <h1>Elisa Marielle</h1>
-        <nav>
-            <a href="#sobre">Sobre mim</a>
-            <a href="#habilidades">Habilidades</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#contato">Contato</a>
-        </nav>
-    </header>
-    <main>
-        <section id="sobre">
-            <div class="sobre">
-                <img class="foto" src="assets/foto.jpeg" alt="minha foto">
-                <h2>Elisa Marielle de Oliveira Carvalho</h2>
-                <p>Estudante de Desenvolvimento e Análise de Sistemas pelo SENAI no SESI Amparo. Aluna do 3° ano do Ensino Médio, buscando uma vaga em medicina na UNICAMP</p>
-                <div class="botoes">
-                    <a href="#contato">Entre em contato</a>
-                    <a href="#projetos">Projetos</a>
-                </div>
-            </div>
-            <hr>
-            <div class="hobbies">
-                <h2 class="title">Hobbies</h2>
-                <span class="line"></span>
-                <div class="grid">
-                    <div class="hobbie">
-                        <p class="hicon">📖</p>
-                        <h3>Ler</h3>
-                    </div>
-                    <div class="hobbie">
-                        <p class="hicon">🎮</p>
-                        <h3>Jogar</h3>
-                    </div>
-                    <div class="hobbie">
-                        <p class="hicon">🏊‍♀️</p>
-                        <h3>Nadar</h3>
-                    </div>
-                    <div class="hobbie">
-                        <p class="hicon">🎧</p>
-                        <h3>Ouvir música</h3>
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="brand" href="#inicio" aria-label="Voltar ao início">SN<span>.</span></a>
+            <nav aria-label="Navegação principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#formacao">Formação</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <a class="top-cta" href="#contato">Vamos conversar <span>↗</span></a>
+        </header>
+
+        <main>
+            <section class="hero" id="inicio">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-line"></span> PORTFÓLIO · 2026</p>
+                    <h1>Olá, eu sou<br><em>Elisa Marielle de Oliveira Carvalho.</em></h1>
+                    <p class="hero-intro">Busco vaga de emprego como jovem aprendiz ou não.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projetos">Conheça meu trabalho <span>↗</span></a>
+                        <a class="text-link" href="#sobre">Um pouco sobre mim <span>↓</span></a>
                     </div>
                 </div>
-            </div>
-        </section>
-        <section id="habilidades">
-            <h2 class="title">Habilidades</h2>
-            <span class="line hline"></span>
-            <div class="habilidades">
-                <div class="habil">
-                    <i class="fa-brands fa-html5"></i>
-                    <h3>HTML</h3>
+                <aside class="hero-card" aria-label="Apresentação resumida">
+                    <div class="portrait-placeholder"><img class="foto-minha" src="./assets/foto.jpeg" alt="eu"></div>
+                    <div class="hero-card-footer">
+                        <div><span class="mini-label">LOCALIZAÇÃO</span><strong>Amparo - SP, Brasil</strong></div>
+                        <span class="availability"><i></i> Aberta a oportunidades</span>
+                    </div>
+                </aside>
+                <div class="hero-index">01 <span>—</span> 06</div>
+            </section>
+
+            <section class="section about-section" id="sobre">
+                <div class="section-heading"><span class="section-number">01 / SOBRE</span><span
+                        class="section-rule"></span></div>
+                <div class="about-grid">
+                    <h2>Curiosidade que<br>vira <em>conhecimento.</em></h2>
+                    <div class="about-text">
+                        <p>Sou Elisa Marille, adolescente de 17 anos que busca uma vaga de emprego para ampliar seus
+                            conhecimentos e suas experiências de vida e no trabalho. Busco uma formação superior em uma
+                            faculdade pública e estudo para alcançar esse sonho.</p>
+                        <p></p>
+                        <div class="about-tags"><span>Aprendizado contínuo</span><span>Organização</span><span>Novas
+                                experiências</span></div>
+                    </div>
                 </div>
-                <div class="habil">
-                    <i class="fa-brands fa-css"></i>
-                    <h3>CSS</h3>
-                </div>
-                <div class="habil">
-                    <i class="fa-brands fa-react"></i>
-                    <h3>React</h3>
-                </div>
-                <div class="habil">
-                    <i class="fa-brands fa-square-js"></i>
-                    <h3>JavaScript</h3>
-                </div>
-                <div class="habil">
-                    <i class="fa-brands fa-node-js"></i>
-                    <h3>Node.js</h3>
-                </div>
-                <div class="habil">
-                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 600 600"><path fill="currentColor" d="M545.2 457.1 338.8 19A33 33 0 0 0 310.6.1a33 33 0 0 0-30.1 15.6L56.7 378.2c-7 11.2-6.8 25.3.4 36.4L166.5 584c8.5 13 24.6 19 39.5 14.5l317.5-93.9a35 35 0 0 0 21.9-18.9 34 34 0 0 0-.2-28.6M499 476l-269.5 79.7a11.3 11.3 0 0 1-14.4-13l96.3-461c1.8-8.5 13.7-10 17.5-2L507 458.2a13 13 0 0 1-8.2 17.8"/></svg>
-                    <h3>Prisma</h3>
-                </div>
-                <div class="habil">
-                    <i class="fa-brands fa-flutter"></i>
-                    <h3>Flutter</h3>
-                </div>
-                <div class="habil">
-                    <i class="fa-solid fa-database"></i>
-                    <h3>mySQL</h3>
-                </div>
-                <div class="habil">
-                    <i class="fa-brands fa-git-alt"></i>
-                    <h3>Git</h3>
-                </div>
-                <div class="habil">
-                    <i class="fa-solid fa-language"></i>
-                    <h3>Inglês Intermediário</h3>
-                </div>
-            </div>
-        </section>
-        <section id="projetos">
-            <h2 class="title">Meus Projetos</h2>
-            <span class="line"></span>
-            <div class="projetos">
-                <article class="projeto-card">
-                    <a href="" target="_blank" class="projeto-imagem">
-                        <img src="assets/pdamor.jpg" alt="Projeto 1">
-                        <div class="imagem-overlay"></div>
-                    </a>
-                    <div class="projeto-info">
-                        <h3>Projeto de Empreendedorismo — Pedaços de Amor</h3>
-                        <p class="desc">Projeto de empreendedorismo desenvolvido no primeiro ano do ensino médio. Pedaços de Amor é uma empresa fictícia de brigadeiros, com referências à Deusa grega Afrodite.</p>
-                        <h4>Tecnologias utilizadas:</h4>
-                        <div class="tecnologias">
-                            <p>Canva</p>
+            </section>
+
+            <section class="section split-section" id="habilidades">
+                <div class="section-heading"><span class="section-number">02 / HABILIDADES</span><span
+                        class="section-rule"></span></div>
+                <div class="split-grid">
+                    <div>
+                        <h2>O que posso<br><em>oferecer.</em></h2>
+                        <p class="section-lead">Competências que desenvolvi e que procuro aprimorar constantemente.</p>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill"><span>01</span>
+                            <div>
+                                <h3>Comunicação</h3>
+                                <p>Busco compartilhar ideias e receber ideias a fim de encontrar um caminho onde todas
+                                    as partes estejam satisfeitas.</p>
+                            </div><b>•••</b>
+                        </div>
+                        <div class="skill"><span>02</span>
+                            <div>
+                                <h3>Organização</h3>
+                                <p>Planejamento, responsabilidade e atenção aos detalhes.</p>
+                            </div><b>•••</b>
+                        </div>
+                        <div class="skill"><span>03</span>
+                            <div>
+                                <h3>Ferramentas digitais</h3>
+                                <p>Conhecimento com o Visual Studio Code, GitHub, conhecimento básico de Excel.</p>
+                            </div><b>•••</b>
+                        </div>
+                        <div class="skill"><span>04</span>
+                            <div>
+                                <h3>Aprendizagem</h3>
+                                <p>Facilidade para pesquisar, aprender e aplicar conhecimentos.</p>
+                            </div><b>•••</b>
                         </div>
                     </div>
-                </article>
+                </div>
+                <div class="hobbies">
+                    <span class="mini-label">FORA DO TRABALHO / HOBBIES</span>
+                    <div class="hobby-items"><span>✳ Leitura</span><span>✳ Música</span><span>✳ Desenho</span><span>✳
+                            Estudos</span><span>✳ Escrever</span></div>
+                </div>
+            </section>
 
-                <article class="projeto-card">
-                    <a href="https://elisamarielle.github.io/pedra_papel_tesoura/" target="_blank" class="projeto-imagem">
-                        <img src="assets/sudoku.png" alt="Projeto do sudoku">
-                        <div class="imagem-overlay"></div>
-                        <span class="ver-projeto">
-                            Ver projeto <span>→</span>
-                        </span>
-                    </a>
-                    <div class="projeto-info">
-                        <h3>Sudoku — Pedra, papel, tesoura e cobra</h3>
-                        <p class="desc">Projeto de desafio utilizando o "Pedra, papel e tesoura" para criar outro tipo de jogo. A adição da cobra faz possível criar um sudoku alternativo com símbolos ao invés de números.</p>
-                        <h4>Tecnologias utilizadas:</h4>
-                        <div class="tecnologias">
-                            <p>HTML</p>
-                            <p>CSS</p>
-                            <p>JavaScript</p>
-                        </div>
-                        <a class="link" href="https://github.com/ElisaMarielle/pedra_papel_tesoura" target="_blank">Ver no github →</a>
-                    </div>
-                </article>
-
-                <article class="projeto-card">
-                    <a href="https://elisamarielle.github.io/daily_check/" target="_blank" class="projeto-imagem">
-                        <img src="assets/dailycheck.png" alt="Projeto Daily Check">
-                        <div class="imagem-overlay"></div>
-                        <span class="ver-projeto">
-                            Ver projeto <span>→</span>
-                        </span>
-                    </a>
-                    <div class="projeto-info">
-                        <h3>Daily Check</h3>
-                        <p class="desc">Projeto FullStack de cadastro de tarefas e aplicação de API de clima para pesquisa de temperatura</p>
-                        <h4>Tecnologias utilizadas:</h4>
-                        <div class="tecnologias">
-                            <p>HTML</p>
-                            <p>CSS</p>
-                            <p>JavaScript</p>
-                            <p>Prisma</p>
-                        </div>
-                        <a class="link" href="https://github.com/ElisaMarielle/daily_check" target="_blank">Ver no github →</a>
-                    </div>
-                </article>
-
-                <article class="projeto-card">
-                    <a href="https://elisamarielle.github.io/Bibliosesi/HTML/html/" target="_blank" class="projeto-imagem">
-                        <img src="assets/bibliosesi.png" alt="TCC">
-                        <div class="imagem-overlay"></div>
-                        <span class="ver-projeto">
-                            Ver projeto <span>→</span>
-                        </span>
-                    </a>
-                    <div class="projeto-info">
-                        <h3>TCC — Bibliosesi</h3>
-                        <p class="desc">Projeto FullStack de conclusão de curso. Bibliosesi é um site para a biblioteca da escola SESI, feito para facilitar a procura de livros e o empréstimo de maneira online e remota, fora da escola.</p>
-                        <h4>Tecnologias utilizadas:</h4>
-                        <div class="tecnologias">
-                            <p>HTML</p>
-                            <p>CSS</p>
-                            <p>JavaScript</p>
-                            <p>Prisma</p>
-                            <p>JSONWebToken</p>
-                            <p>Flutter Dart</p>
-                            <p>Entre outros...</p>
-                        </div>
-                        <a class="link" href="https://github.com/ElisaMarielle/Bibliosesi" target="_blank">Ver no github →</a>
-                    </div>
-                </article>
-            </div>
-            
-        </section>
-        <section id="contato">
-            <h2 class="title">Entre em contato</h2>
-            <span class="line hline"></span>
-            <div class="contato">
-                <div class="contato-info">
-                    <h2>Vamos nos conectar!</h2>
-                    <p class="contato-descricao">
-                        Estou sempre aberta a novas oportunidades e colaborações.
-                        Entre em contato comigo através das redes sociais ou pelo
-                        GitHub.
-                    </p>
-                    <div class="redes-sociais">
-                        <a href="https://github.com/ElisaMarielle" target="_blank" class="rede">
-                            <div class="rede-icone">
-                                <i class="fa-brands fa-github"></i>
+            <section class="section education-section" id="formacao">
+                <div class="section-heading"><span class="section-number">03 / FORMAÇÃO</span><span
+                        class="section-rule"></span></div>
+                <div class="education-grid">
+                    <h2>Minha<br><em>trajetória.</em></h2>
+                    <div class="timeline">
+                        <article class="timeline-item"><span class="timeline-date">2024 — 2026</span>
+                            <div>
+                                <h3>Ensino Médio completo</h3>
+                                <p>SESI Waldir Beira - 356 · Amparo, São Paulo</p>
                             </div>
-                            <div class="rede-texto">
-                                <strong>GitHub</strong>
-                                <span>@ElisaMarielle</span>
+                        </article>
+                        <article class="timeline-item"><span class="timeline-date">2025 — 2026</span>
+                            <div>
+                                <h3>Curso de Análise e Desenvolvimento de Sistemas</h3>
+                                <p>SENAI</p><small>Aprendizado de programação em C, JavaScript, HTML e CSS, Dart e
+                                    Flutter, além de conhecimento básico em Excel e React.</small>
                             </div>
-                        </a>
-
-                        <a href="https://instagram.com/" target="_blank" class="rede">
-                            <div class="rede-icone">
-                                <i class="fa-brands fa-instagram"></i>
-                            </div>
-                            <div class="rede-texto">
-                                <strong>Instagram</strong>
-                                <span>@elisamarielle</span>
-                            </div>
-                        </a>
-
-                        <a href="https://wa.me/19997409539" target="_blank" class="rede">
-                            <div class="rede-icone">
-                                <i class="fa-brands fa-whatsapp"></i>
-                            </div>
-                            <div class="rede-texto">
-                                <strong>Whatsapp</strong>
-                                <span>(19) 99740-9539</span>
-                            </div>
-                        </a>
+                        </article>
                     </div>
                 </div>
+            </section>
 
-                <!-- LADO DIREITO -->
-                <form class="formulario-contato">
-                    <div class="campo">
-                        <label for="nome">Nome</label>
-                        <input type="text" id="nome" name="nome">
+            <section class="section projects-section" id="projetos">
+                <div class="section-heading"><span class="section-number">04 / PROJETOS</span><span
+                        class="section-rule"></span></div>
+                <div class="projects-title">
+                    <h2>Ideias em <em>prática.</em></h2>
+                    <p>Projetos acadêmicos e pessoais.</p>
+                </div>
+                <div class="project-grid">
+                    <article class="project-card project-featured">
+                        <div class="project-visual visual-one">
+                            <img src="./assets/bibliosesi.png" alt="Bibliosesi">
+                            <span>01</span>
+                            <small>PROJETO EM DESTAQUE</small>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <span class="project-type">ACADÊMICO</span>
+                                <h3>Bibliosesi</h3>
+                                <p>Biblioteca virtual pensada para escolas SESI, para facilitar a busca e o empréstimo
+                                    de livros. Meu TCC. Participei como líder do grupo, trabalhando tanto no frontend
+                                    quanto no backend.</p>
+                            </div>
+                            <a href="https://elisamarielle.github.io/Bibliosesi/Frontend/html/index.htm" target="_blank"
+                                rel="noopener noreferrer" class="project-link" aria-label="Visitar Bibliosesi">↗</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-visual visual-two"><span>02</span>
+                            <div class="visual-shape"></div><small>PROJETO PARA NOTA</small>
+                        </div>
+                        <div class="project-info">
+                            <div><span class="project-type">ESTUDO</span>
+                                <h3>Pedaços de Amor</h3>
+                                <p>Projeto desenvolvido no primeiro ano do ensino médio nas aulas de empreendedorismo,
+                                    para um "SharkTank" de empresa de brigadeiros. Nosso projeto foi escolhido como o
+                                    melhor de ambas as turmas do primeiro ano.</p>
+                            </div><a href="#" class="project-link" aria-label="Adicionar link do projeto">↗</a>
+                        </div>
+                    </article>
+                </div>
+                <!-- <p class="project-note">Ainda não tem projetos formais? Você pode incluir trabalhos escolares, estudos pessoais, voluntariado ou projetos próprios.</p> -->
+            </section>
+
+            <section class="contact-section" id="contato">
+                <div class="section-heading"><span class="section-number">05 / CONTATO</span><span
+                        class="section-rule"></span></div>
+                <div class="contact-content">
+                    <p class="eyebrow">BOAS CONEXÕES COMEÇAM COM UMA CONVERSA</p>
+                    <h2>Vamos criar algo<br><em>interessante?</em></h2>
+                    <p class="contact-copy">Estou disponível para conversar sobre oportunidades, projetos e novas
+                        experiências.</p>
+                    <div class="contact-links">
+                        <a
+                            href="mailto:elisamarielle05@gmail.com"><span>E-MAIL</span><strong>elisamarielle05@gmail.com</strong><b>↗</b></a>
+                        <a href="https://github.com/ElisaMarielle/" target="_blank"
+                            rel="noreferrer"><span>GITHUB</span><strong>ElisaMarielle</strong><b>↗</b></a>
                     </div>
-                    <div class="campo">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email">
-                    </div>
-                    <div class="campo">
-                        <label for="mensagem">Mensagem</label>
-                        <textarea id="mensagem" name="mensagem"></textarea>
-                    </div>
-                    <button>
-                        Enviar Mensagem
-                    </button>
-                </form>
-            </div>
-            
-        </section>
-    </main>
-    <footer>&copy; 2026 Elisa Marille. Todos os direitos reservados.</footer>
+                </div>
+                <footer><a class="brand" href="#inicio">SN<span>.</span></a><span>Feito com intenção e cuidado.</span><a
+                        href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
 </body>
+
 </html>
